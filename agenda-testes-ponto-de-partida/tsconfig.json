@@ -1,0 +1,15 @@
+{
+  // As regras do TypeScript para este projeto.
+  // O @vue/tsconfig traz as regras recomendadas pelo time do Vue.
+  "extends": "@vue/tsconfig/tsconfig.dom.json",
+  "compilerOptions": {
+    // Enquanto a mudança não termina, os arquivos .js continuam valendo.
+    "allowJs": true,
+    // O JavaScript até 2023 (o toSorted do agenda.ts é de 2023) e o navegador.
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    // Os tipos do Vite (por exemplo, o import do style.css).
+    "types": ["vite/client"]
+  },
+  // Onde estão os arquivos do projeto.
+  "include": ["src/**/*.ts", "src/**/*.js", "src/**/*.vue"]
+}
