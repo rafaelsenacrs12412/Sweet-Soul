@@ -1,8 +1,8 @@
 import { createRouter, createWebHashHistory } from 'vue-router';
 import PaginaInicio from './pages/PaginaInicio.vue';
-import PaginaLoja from './pages/PaginaEncomendas.vue';
-import PaginaEncomendas from './pages/PaginaLoja.vue';
-import PaginaEventos from './pages/PaginaFeedback.vue';
+import PaginaLoja from './pages/PaginaLoja.vue';
+import PaginaEncomendas from './pages/PaginaEncomendas.vue';
+import PaginaEventos from './pages/PaginaEventos.vue';
 import PaginaFeedback from './pages/PaginaFeedback.vue';
 
 const rotas = [

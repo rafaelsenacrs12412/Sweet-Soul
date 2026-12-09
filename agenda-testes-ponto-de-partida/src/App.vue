@@ -4,17 +4,8 @@
     os botões do navegador não estão à vista (tela cheia, app instalado).
 -->
 <script setup>
-import { useRouter } from 'vue-router';
-
-const router = useRouter();
-
-function voltarPagina() {
-    router.back();
-}
-
-function avancarPagina() {
-    router.forward();
-}
+import CabecalhoSite from './components/cabecalhoSite.vue';
+import RodapeSite from './components/RodapeSite.vue';
 </script>
 
 <template>
@@ -22,3 +13,4 @@ function avancarPagina() {
         
     </header>
 </template>
+
