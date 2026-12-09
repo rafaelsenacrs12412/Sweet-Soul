@@ -18,4 +18,7 @@ function avancarPagina() {
 </script>
 
 <template>
+     <header>
+        
+    </header>
 </template>
