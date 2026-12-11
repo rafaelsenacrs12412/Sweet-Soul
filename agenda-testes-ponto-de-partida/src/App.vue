@@ -3,14 +3,27 @@
     no RouterView. O menu tem as setas de voltar e avançar, para quando
     os botões do navegador não estão à vista (tela cheia, app instalado).
 -->
+
 <script setup>
-import CabecalhoSite from './components/cabecalhoSite.vue';
-import RodapeSite from './components/RodapeSite.vue';
+import Cabecalho from './components/Cabecalho.vue'
+import Rodape from './components/Rodape.vue';
 </script>
 
 <template>
-     <header>
+    <div class="flex flex-col min-h-screen">
+        <div>
+            <header>
+                <Cabecalho />
+            </header>
+        </div>
         
-    </header>
+        <main class="flex-1">
+            <RouterView />
+        </main>
+        
+        <footer class="mt-auto ">
+            <Rodape />
+        </footer>
+    </div>
 </template>
 
