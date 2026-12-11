@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+
+.fundo {
+    position: fixed;
+    inset: 0;
+    z-index: -10;
+    background-image: url("/src/assestsRafael/Fundo.png");
+    background-repeat: repeat;
+    opacity: 0.6; /* Mude aqui: 0.1 (bem fraco) até 1.0 (forte) */
+}
+
+
+
+

@@ -5,19 +5,25 @@
 -->
 
 <script setup>
-import Cabecalho from './components/cabecalho.vue'
+import Cabecalho from './components/Cabecalho.vue'
 import Rodape from './components/Rodape.vue';
 </script>
 
 <template>
-    <div>
-        <Cabecalho />
-    </div>
-
-        <main>
+    <div class="flex flex-col min-h-screen">
+        <div>
+            <header>
+                <Cabecalho />
+            </header>
+        </div>
+        
+        <main class="flex-1">
             <RouterView />
         </main>
-
-        <Rodape />
+        
+        <footer class="mt-auto ">
+            <Rodape />
+        </footer>
+    </div>
 </template>
 
