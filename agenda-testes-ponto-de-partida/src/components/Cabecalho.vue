@@ -18,7 +18,7 @@ const { botaoSelecionado } = menuCor(); // Já vem rosa por padrão
             />
         </div>
 
-        <div class="flex ml-[400px] mt-[12px] items-center gap-7 text-4xl 'indie-flower-regular'">
+        <div class="flex ml-[400px] mt-[12px] items-center gap-7 text-4xl 'Indie-Flower-regular'">
 
             <RouterLink to="/" :class="botaoSelecionado('/')">  Início </RouterLink>
 

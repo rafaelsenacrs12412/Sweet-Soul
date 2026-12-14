@@ -13,7 +13,7 @@ const { botaoSelecionado } = menuCor('azul'); // Ativa o tema azul para todo o r
                 v-for="n in 2"
                 :key="n"
                 src="/src/assestsRafael/calda.png"
-                class="h-[121px] w-auto size-1 bg-repeat-round"
+                class="h-[120px] w-auto size-1 bg-repeat-round"
             />
             <div class="absolute inset-0 flex flex-col items-center justify-end gap-6">
                 <b class="text-4xl itim-regular text-center leading-[1.2] ">Agradecemos à preferência! <br /> volte sempre!</b>
@@ -21,19 +21,19 @@ const { botaoSelecionado } = menuCor('azul'); // Ativa o tema azul para todo o r
                 <div class="flex flex-row items-center justify-center gap-10">
                 <img
                     src="/src/assestsRafael/instagram.png"
-                    class="h-25 w-auto hover:bg-[#de73c4] transition-colors "
+                    class="h-25 w-auto"
                 >
 
                 <img
                     src="/src/assestsRafael/whatsapp.png"
-                    class="h-25 w-auto hover:text-[#de73c4] transition-colors"
+                    class="h-25 w-auto"
                 >
 
                 <img
                     src="/src/assestsRafael/telefone.png"
-                    class="h-25 w-auto hover:text-[#de73c4]"
+                    class="h-25 w-auto"
                 >
-                </div>
+            </div>
 
                 <div class="flex ml-[20px] items-center gap-7 text-4xl 'Indie_Flower'">
 
