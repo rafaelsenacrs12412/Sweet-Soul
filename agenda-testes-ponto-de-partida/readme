@@ -1,0 +1,145 @@
+<script setup lang="ts">
+import carrosel1 from '../assets/antony/carrosel/carrosel1.jpeg';
+import carrosel2 from '../assets/antony/carrosel/carrosel2.jpeg';
+import carrosel3 from '../assets/antony/carrosel/carrosel3.jpeg';
+import { useCarrossel } from '../composables/useCarrossel';
+
+const fotos = [carrosel1, carrosel2, carrosel3];
+const { fotoAtual, irPara } = useCarrossel(fotos.length, 5000);
+</script>
+
+<template>
+  <section
+    class="banner"
+    aria-label="Promoções da confeitaria"
+    aria-roledescription="carrossel"
+  >
+    <div class="banner__imagem">
+      <Transition name="banner-fade" mode="out-in">
+        <img
+          :key="fotoAtual"
+          class="banner__foto"
+          :src="fotos[fotoAtual]"
+          alt="Doces artesanais da confeitaria"
+        />
+      </Transition>
+      <div class="banner__sombra" aria-hidden="true"></div>
+      <p class="banner__mensagem">Promoção deliciosa esperando por você!</p>
+
+      <div class="banner__indicadores" aria-label="Escolher foto">
+        <button
+          v-for="(_, indice) in fotos"
+          :key="indice"
+          class="banner__indicador"
+          :class="{ 'banner__indicador--ativo': fotoAtual === indice }"
+          type="button"
+          :aria-label="`Mostrar foto ${indice + 1}`"
+          :aria-pressed="fotoAtual === indice"
+          @click="irPara(indice)"
+        ></button>
+      </div>
+    </div>
+  </section>
+</template>
+
+<style scoped>
+.banner {
+  width: min(100%, 72rem);
+  margin: clamp(1rem, 3vw, 2rem) auto 0;
+}
+
+.banner__imagem {
+  position: relative;
+  display: grid;
+  min-height: 14rem;
+  height: clamp(14rem, 34vw, 23rem);
+  overflow: hidden;
+  place-items: center;
+  background: #4a3238;
+}
+
+.banner__foto,
+.banner__sombra {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.banner__foto {
+  object-fit: cover;
+}
+
+.banner__sombra {
+  background: linear-gradient(90deg, rgb(0 0 0 / 30%), rgb(0 0 0 / 12%), rgb(0 0 0 / 30%));
+}
+
+.banner__mensagem {
+  z-index: 1;
+  margin: 0;
+  padding: 1rem;
+  color: #ff83c2;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.15rem, 3vw, 1.8rem);
+  font-style: italic;
+  font-weight: 600;
+  text-align: center;
+  text-shadow: 0 1px 5px rgb(0 0 0 / 65%);
+}
+
+.banner__indicadores {
+  position: absolute;
+  z-index: 2;
+  inset-inline: 0;
+  bottom: 0.65rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.banner__indicador {
+  width: 1rem;
+  height: 1rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  cursor: pointer;
+  transition: transform 160ms ease, background-color 160ms ease;
+}
+
+.banner__indicador:hover {
+  transform: scale(1.12);
+}
+
+.banner__indicador--ativo {
+  background: #ffe28a;
+}
+
+.banner__indicador:focus-visible {
+  outline: 2px solid #ff83c2;
+  outline-offset: 3px;
+}
+
+.banner-fade-enter-active,
+.banner-fade-leave-active {
+  transition: opacity 250ms ease;
+}
+
+.banner-fade-enter-from,
+.banner-fade-leave-to {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .banner__indicador,
+  .banner-fade-enter-active,
+  .banner-fade-leave-active {
+    transition-duration: 0.01ms;
+  }
+}
+</style>
+
+
+
+import BannerCarrossel from '../components/BannerCarrossel.vue';
