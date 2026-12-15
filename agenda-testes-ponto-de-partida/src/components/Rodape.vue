@@ -8,34 +8,59 @@ const { botaoSelecionado } = menuCor('azul'); // Ativa o tema azul para todo o r
 
 <template>
     <footer class="w-full">
-        <div class=" flex flex-row relative h-[550px] items-start justify-center bg-[#D8C7FA] ">
+        <div class="relative flex h-[clamp(390px,34vw,550px)] min-h-[390px] justify-center overflow-hidden bg-[#D8C7FA] max-[900px]:h-[clamp(420px,70vw,520px)]">
             <img
                 v-for="n in 2"
                 :key="n"
                 src="/src/assestsRafael/calda.png"
-                class="h-[120px] w-auto size-1 bg-repeat-round"
+                class="h-[clamp(72px,7vw,120px)] w-auto object-contain"
             />
-            <div class="absolute inset-0 flex flex-col items-center justify-end gap-6">
-                <b class="text-4xl itim-regular text-center leading-[1.2] ">Agradecemos à preferência! <br /> volte sempre!</b>
+            <div class="absolute inset-0 flex flex-col items-center justify-end gap-[clamp(10px,1.2vw,20px)] px-4 pt-6 text-center">
+                <b class="font-['Itim'] text-[clamp(24px,2.2vw,38px)] leading-[1.2]">Agradecemos à preferência! <br /> volte sempre!</b>
 
-                <div class="flex flex-row items-center justify-center gap-10">
-                <img
-                    src="/src/assestsRafael/instagram.png"
-                    class="h-25 w-auto"
+                <div class="flex items-center justify-center gap-[clamp(24px,4vw,64px)]">
+                <a
+                    href="https://www.instagram.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Abrir Instagram"
                 >
+                    <img
+                        src="/src/assestsRafael/instagram.png"
+                        alt="Instagram"
+                        class="h-[clamp(52px,6vw,100px)] w-auto object-contain"
+                    >
+                </a>
 
-                <img
-                    src="/src/assestsRafael/whatsapp.png"
-                    class="h-25 w-auto"
+                <a
+                    href="https://wa.me/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Abrir WhatsApp"
                 >
+                    <img
+                        src="/src/assestsRafael/whatsapp.png"
+                        alt="WhatsApp"
+                        class="h-[clamp(52px,6vw,100px)] w-auto object-contain"
+                    >
+                </a>
 
-                <img
-                    src="/src/assestsRafael/telefone.png"
-                    class="h-25 w-auto"
+                <a
+                    href="tel:"
+                    aria-label="Ligar"
                 >
+                    <img
+                        src="/src/assestsRafael/telefone.png"
+                        alt="Telefone"
+                        class="h-[clamp(52px,6vw,100px)] w-auto object-contain"
+                    >
+                </a>
             </div>
 
-                <div class="flex ml-[20px] items-center gap-7 text-4xl 'Indie_Flower'">
+                <nav
+                    class="flex max-w-full items-center justify-center gap-[clamp(12px,2.2vw,36px)] overflow-x-auto whitespace-nowrap px-2 font-['Indie_Flower'] text-[clamp(18px,1.8vw,32px)] leading-[1.1] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+                    aria-label="Menu do rodapé"
+                >
 
                     <RouterLink to="/" :class="botaoSelecionado('/')">  Início </RouterLink>
 
@@ -46,12 +71,13 @@ const { botaoSelecionado } = menuCor('azul'); // Ativa o tema azul para todo o r
                     <RouterLink to="/encomendas" :class="botaoSelecionado('/encomendas')"> Encomendas & Contatos </RouterLink>
 
                     <RouterLink to="/feedback" :class="botaoSelecionado('/feedback')"> Feedback </RouterLink>
-                </div>
+                </nav>
 
                 <div>
                     <img
                         src="/src/assestsRafael/logo.png"
-                        class="h-40"
+                        alt="Sweet & Soul"
+                        class="h-[clamp(100px,9vw,160px)] w-auto object-contain"
                     >
                 </div>
 

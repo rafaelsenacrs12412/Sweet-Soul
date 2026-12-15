@@ -9,16 +9,19 @@ const { botaoSelecionado } = menuCor(); // Já vem rosa por padrão
 </script>
 
 <template>
-    <header>
-        <div class="relative flex h-25 items-start bg-[#ffe999] px-6">
+    <header class="relative z-10 bg-[#ffe999]">
+        <div class="relative flex items-start h-[clamp(76px,8vw,112px)] px-[clamp(16px,2vw,32px)]">
             <img
-            src="/src/assestsRafael/Logo.png"
-            alt="Sweet & Soul"
-            class="h-55 w-auto"
+                src="/src/assestsRafael/Logo.png"
+                alt="Sweet & Soul"
+                class="relative z-[1] h-[clamp(150px,13vw,220px)] w-auto object-contain"
             />
         </div>
 
-        <div class="flex ml-[400px] mt-[12px] items-center gap-7 text-4xl 'Indie-Flower-regular'">
+        <nav
+            class="absolute top-[clamp(82px,7.5vw,124px)] left-[clamp(260px,24vw,420px)] right-[clamp(16px,2vw,32px)] flex min-h-[58px] items-center gap-[clamp(12px,2.2vw,36px)] overflow-x-auto whitespace-nowrap font-['Indie_Flower'] text-[clamp(18px,1.8vw,32px)] leading-[1.1] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden max-[900px]:static max-[900px]:w-full max-[900px]:min-h-[72px] max-[900px]:box-border max-[900px]:px-4 max-[900px]:pb-3"
+            aria-label="Menu principal"
+        >
 
             <RouterLink to="/" :class="botaoSelecionado('/')">  Início </RouterLink>
 
@@ -29,7 +32,7 @@ const { botaoSelecionado } = menuCor(); // Já vem rosa por padrão
             <RouterLink to="/encomendas" :class="botaoSelecionado('/encomendas')"> Encomendas & Contatos </RouterLink>
 
             <RouterLink to="/feedback" :class="botaoSelecionado('/feedback')"> Feedback </RouterLink>
-        </div>
+        </nav>
 
     </header>
 </template>

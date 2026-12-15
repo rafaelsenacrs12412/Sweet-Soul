@@ -10,7 +10,11 @@ import Rodape from './components/Rodape.vue';
 </script>
 
 <template>
-    <div class="flex flex-col min-h-screen">
+    <div class="relative flex min-h-screen flex-col">
+        <div
+            class="fixed inset-0 -z-10 bg-[url('/src/assestsRafael/Fundo.png')] bg-repeat opacity-60"
+            aria-hidden="true"
+        ></div>
         <div>
             <header>
                 <Cabecalho />
