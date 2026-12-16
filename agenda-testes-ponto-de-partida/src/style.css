@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&family=Itim&family=Special+Elite&display=swap');
+@import "tailwindcss";
+
+
+:root{
+    
+    --color-rosa: #ff7eb6;
+    --color-azul: #3d8fe0;
+    --color-ouro: #c9a227;
+    --color-creme: #f6f1e7;
+}
+
+@layer base {
+    html {
+        font-size: 19px;
+    } 
+}
+
+.itim-regular {
+  font-family: "Itim", cursive;
+   font-weight: 400;
+  font-style: normal;
+
+}
+
+.indie-flower-regular {
+  font-family: "Indie Flower", cursive;
+   font-weight: 400;
+  font-style: normal;
+
+}
