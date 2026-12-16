@@ -1,12 +1,11 @@
 import { createRouter, createWebHashHistory } from 'vue-router';
-import PaginaInicio from './pages/PaginaInicio.vue';
 import PaginaLoja from './pages/PaginaLoja.vue';
 import PaginaEncomendas from './pages/PaginaEncomendas.vue';
 import PaginaEventos from './pages/PaginaEventos.vue';
 import PaginaFeedback from './pages/PaginaFeedback.vue';
 
 const rotas = [
-    { path: '/', component: PaginaInicio },
+    { path: '/', redirect: '/loja' },
     { path: '/loja', component: PaginaLoja },
     { path: '/encomendas', component: PaginaEncomendas },
     { path: '/eventos', component: PaginaEventos },
